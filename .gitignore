@@ -1,0 +1,13 @@
+# Node
+node_modules/
+dist/
+.env
+
+# .NET
+bin/
+obj/
+*.user
+*.vs
+
+# Visual Studio
+.vs/
